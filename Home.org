@@ -1,5 +1,5 @@
 Welcome to the DoST wiki!
 * 为什么要使用DoST
-** 跨平台
-** 高效
+1. 跨平台
+2. 高效
 * DoST的作用
